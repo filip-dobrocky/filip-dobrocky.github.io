@@ -9,6 +9,11 @@ on:
   schedule:
     - cron: '0 0 * * *'
 
+  # Redeploy after the CV build, whose bot push doesn't trigger workflows
+  workflow_run:
+    workflows: ["Build CV PDF"]
+    types: [completed]
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
