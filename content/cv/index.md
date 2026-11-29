@@ -62,7 +62,7 @@ Music composition & sound design for theatre (+ other media)
 Bicycle mechanic  
 {{< endcolumns>}}
 {{< columns>}}
-2022, 2024, 2025
+2022, 2024, 2025, 2026
 {{< column>}}
 **Projekt Trychtýř** (SVITAVA transmedia art lab)  
 Collaborative art project presented at SONDA festival  

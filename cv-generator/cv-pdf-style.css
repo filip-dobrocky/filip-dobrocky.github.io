@@ -150,20 +150,16 @@ th, td {
 }
 
 .cv-row {
-    display: flex;
-    flex-direction: row-reverse;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 2em;
-    /* margin-bottom: 0.5em; */
+    display: flow-root;
 }
 .cv-detail {
-    flex: 1;
+    display: block;
+    margin-right: 24ch;
 }
 
 .cv-year {
-    min-width: 10ch;
-    text-align: left;
+    float: right;
+    width: 22ch;
     font-weight: bold;
     color: var(--color-highlight);
 }

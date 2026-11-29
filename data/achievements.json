@@ -23,7 +23,7 @@
       "type": "performance",
       "description": "Playing the bicycle.",
       "link": "/works/cycle/",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Lithic",
@@ -32,7 +32,7 @@
       "type": "installation",
       "description": "Semestral piece presentation.",
       "link": "/works/lithic/",
-      "selected": true
+      "selected": false
     },
     {
       "title": "STRUCTURE",
@@ -41,7 +41,7 @@
       "type": "AV performance",
       "description": "Semestral piece presentation.",
       "link": "/works/structure/",
-      "selected": true
+      "selected": false
     },
     {
       "title": "STRUCTURE",
@@ -50,7 +50,7 @@
       "type": "AV performance",
       "description": "Open Studios Brno 2024.",
       "link": "/works/structure/",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Hrdinky smíření",
@@ -66,7 +66,7 @@
       "place": "113/115 Output, CO.LABS, Brno, CZ",
       "type": "performance",
       "description": "Tape machine performance.",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Geofónie",
@@ -117,7 +117,7 @@
       "date": "2025-06-23",
       "place": "IEM Cube, Graz, AT",
       "type": "concert",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Unveil",
@@ -125,7 +125,7 @@
       "place": "IEM Cube, Graz, AT",
       "type": "composition",
       "description": "Final concert of the Live Electronics course at IEM.",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Geofónie",
@@ -142,7 +142,7 @@
       "place": "Lumos, Brno, CZ",
       "type": "live coding performance",
       "description": "Zítra nevstáváme, bazmek entertainment.",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Art / Work Balance",
@@ -165,7 +165,7 @@
       "place": "Soundchain, Divadlo na Orlí, Brno, CZ",
       "type": "composition",
       "description": "Piece for voice and live electronics, performed by Vojtěch Šembera.",
-      "selected": true
+      "selected": false
     },
     {
       "title": "PicidÆ",
@@ -181,7 +181,7 @@
       "date": "2025-12-03",
       "place": "Studio soudobé hudby, HF JAMU, Brno, CZ",
       "type": "live coding performance",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Le Placard / Brno Headphone Festival 2025",
@@ -197,7 +197,7 @@
       "type": "installation",
       "description": "Semestral piece presentation.",
       "link": "/works/ecosystem/",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Ceramic Landscapes",
@@ -205,7 +205,7 @@
       "place": "NanoFestical, Kafara, Brno, CZ",
       "type": "performance",
       "description": "W/ Petr Němec and Sára Bočková",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Ecosystem 2.0",
@@ -213,7 +213,7 @@
       "place": "Soundchain, Divadlo na Orlí, Brno, CZ",
       "type": "installation",
       "link": "/works/ecosystem/",
-      "selected": true
+      "selected": false
     },
     {
       "title": "hear:here",
@@ -222,7 +222,7 @@
       "type": "sound walk",
       "description": "Launch of hear:here, collective sound mapping platform.",
       "link": "/works/hear-here/",
-      "selected": true
+      "selected": false
     },
     {
       "title": "„Samé schválnosti a vtipy“ – Janáčkovo Capriccio 1926",
@@ -253,7 +253,7 @@
       "place": "Hraničář, Ústí nad Labem, CZ",
       "type": "performance",
       "description": "W/ Agáta Kertész.",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Rizodencies 2026: Scores",
