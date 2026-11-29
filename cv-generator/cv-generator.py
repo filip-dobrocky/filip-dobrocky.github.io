@@ -1,12 +1,13 @@
 import re
+import json
 import inspect
 from pathlib import Path
 from md2pdf.core import md2pdf
 
 # Paths
 input_md = "../content/cv/index.md"
-output_md = "cv_preprocessed.md"
-output_pdf = "cv.pdf"
+achievements_json = "../data/achievements.json"
+LONG_MARKER = "<!-- long-cv -->"
 css_path = "cv-pdf-style.css"  # Adjust as needed
 
 
@@ -54,7 +55,19 @@ header = f"""
 </div>
 """
 
-def preprocess_markdown(input_path, output_path):
+def presentations_markdown(path):
+    with open(path, "r", encoding="utf-8") as f:
+        items = json.load(f)["list"]
+    rows = []
+    for a in sorted((a for a in items if a.get("selected")), key=lambda a: a["date"], reverse=True):
+        detail = f"**{a['title']}** · {a['type']}  \n{a['place']}"
+        if a.get("description"):
+            detail += f" · {a['description']}"
+        rows.append(f"{{{{< columns>}}}}\n{a['date'][:4]}\n{{{{< column>}}}}\n{detail}\n{{{{< endcolumns>}}}}")
+    return "\n".join(rows)
+
+
+def preprocess_markdown(input_path, output_path, long):
 
     with open(input_path, "r", encoding="utf-8") as f:
         content = f.read()
@@ -65,6 +78,12 @@ def preprocess_markdown(input_path, output_path):
     # Extract content after '# CV'
     match = re.search(r"# CV(.*)", content, flags=re.DOTALL)
     cv_content = match.group(1) if match else content
+
+    # Short CV ends at the marker; the long one keeps the rest, with presentations from achievements.json
+    if long:
+        cv_content = re.sub(r"\{\{< achievements[^>]*>\}\}", lambda _: presentations_markdown(achievements_json), cv_content)
+    else:
+        cv_content = cv_content.split(LONG_MARKER)[0]
 
     # Replace Hugo shortcodes with HTML tags
     cv_content = cv_content.replace("{{< columns>}}", "<span class=\"cv-row\">\n<span class=\"cv-year\">")
@@ -95,6 +114,7 @@ def generate_pdf(md_path, pdf_path, css_path):
     md2pdf(output, **kwargs)
 
 if __name__ == "__main__":
-    preprocess_markdown(input_md, output_md)
-    generate_pdf(output_md, output_pdf, css_path)
-    print(f"PDF generated at {output_pdf}")
+    for name, long in (("cv", False), ("cv_long", True)):
+        preprocess_markdown(input_md, f"{name}_preprocessed.md", long)
+        generate_pdf(f"{name}_preprocessed.md", f"{name}.pdf", css_path)
+        print(f"PDF generated at {name}.pdf")

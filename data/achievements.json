@@ -5,14 +5,16 @@
       "date": "2022-11-12",
       "place": "SONDA festival, Planetarium, Brno, CZ",
       "type": "performance / installation",
-      "link": "/works/phone-orchestra/"
+      "link": "/works/phone-orchestra/",
+      "selected": true
     },
     {
       "title": "Sny z Betonu",
       "date": "2023-12-10",
       "place": "CO.LABS, Brno, CZ",
       "type": "Sound walk",
-      "description": "Bazmek entertainment."
+      "description": "Bazmek entertainment.",
+      "selected": true
     },
     {
       "title": "Cycle (live)",
@@ -20,7 +22,8 @@
       "place": "CO.LABS, Brno, CZ",
       "type": "performance",
       "description": "Playing the bicycle.",
-      "link": "/works/cycle/"
+      "link": "/works/cycle/",
+      "selected": true
     },
     {
       "title": "Lithic",
@@ -28,7 +31,8 @@
       "place": "HF JAMU, Brno, CZ",
       "type": "installation",
       "description": "Semestral piece presentation.",
-      "link": "/works/lithic/"
+      "link": "/works/lithic/",
+      "selected": true
     },
     {
       "title": "STRUCTURE",
@@ -36,7 +40,8 @@
       "place": "Divadlo na Orlí, Brno, CZ",
       "type": "AV performance",
       "description": "Semestral piece presentation.",
-      "link": "/works/structure/"
+      "link": "/works/structure/",
+      "selected": true
     },
     {
       "title": "STRUCTURE",
@@ -44,21 +49,24 @@
       "place": "SVITAVA transmedia art lab, Brno, CZ",
       "type": "AV performance",
       "description": "Open Studios Brno 2024.",
-      "link": "/works/structure/"
+      "link": "/works/structure/",
+      "selected": true
     },
     {
       "title": "Hrdinky smíření",
       "date": "2024-06-24",
       "place": "Industra, Brno, CZ",
       "type": "Music for theatre",
-      "description": "Bazmek entertainment."
+      "description": "Bazmek entertainment.",
+      "selected": true
     },
     {
       "title": "Erase Head",
       "date": "2024-10-17",
       "place": "113/115 Output, CO.LABS, Brno, CZ",
       "type": "performance",
-      "description": "Tape machine performance."
+      "description": "Tape machine performance.",
+      "selected": true
     },
     {
       "title": "Geofónie",
@@ -66,7 +74,8 @@
       "place": "Lom Hády, Brno, CZ",
       "type": "installation",
       "description": "With Trychtýř collective, part of SONDA 2024.",
-      "link": "/works/geofonie/"
+      "link": "/works/geofonie/",
+      "selected": true
     },
     {
       "title": "STRUCTURE",
@@ -74,7 +83,8 @@
       "place": "SONDA festival, Studio Marta, Brno, CZ",
       "type": "AV performance",
       "description": "Before Suzan Peeters, SPIME.IM, Jasmine Guffond, Jan Jelinek.",
-      "link": "/works/structure/"
+      "link": "/works/structure/",
+      "selected": true
     },
     {
       "title": "Posezení",
@@ -82,7 +92,8 @@
       "place": "Komenského náměstí, in front of HF JAMU, Brno, CZ",
       "type": "installation",
       "description": "Interactive ambient sound bench.",
-      "link": "/works/posezeni/"
+      "link": "/works/posezeni/",
+      "selected": true
     },
     {
       "title": "Geofónie",
@@ -90,27 +101,31 @@
       "place": "CO.LABS, Brno, CZ",
       "type": "installation",
       "description": "Brno Art Week 2025.",
-      "link": "/works/geofonie/"
+      "link": "/works/geofonie/",
+      "selected": true
     },
     {
       "title": "ultranoise",
       "date": "2025-06-13",
       "place": "Kunst Klub Kräftner, Graz, AT",
       "type": "installation",
-      "description": "Sound art exhibition of the IEM, ultrasound kinetic installation."
+      "description": "Sound art exhibition of the IEM, ultrasound kinetic installation.",
+      "selected": true
     },
     {
       "title": "IEM ensemble concert",
       "date": "2025-06-23",
       "place": "IEM Cube, Graz, AT",
-      "type": "concert"
+      "type": "concert",
+      "selected": true
     },
     {
       "title": "Unveil",
       "date": "2025-06-30",
       "place": "IEM Cube, Graz, AT",
       "type": "composition",
-      "description": "Final concert of the Live Electronics course at IEM."
+      "description": "Final concert of the Live Electronics course at IEM.",
+      "selected": true
     },
     {
       "title": "Geofónie",
@@ -118,34 +133,39 @@
       "place": "Světlo Valmez 2025, Valašské Meziříčí, CZ",
       "type": "installation",
       "description": "With Trychtýř collective.",
-      "link": "/works/geofonie/"
+      "link": "/works/geofonie/",
+      "selected": true
     },
     {
       "title": "Art / Work Balance",
       "date": "2025-10-06",
       "place": "Lumos, Brno, CZ",
       "type": "live coding performance",
-      "description": "Zítra nevstáváme, bazmek entertainment."
+      "description": "Zítra nevstáváme, bazmek entertainment.",
+      "selected": true
     },
     {
       "title": "Art / Work Balance",
       "date": "2025-10-14",
       "place": "CMKK Nacht, Kultum, Graz, AT",
-      "type": "live coding performance"
+      "type": "live coding performance",
+      "selected": true
     },
     {
       "title": "Music for N Computer Musicians",
       "date": "2025-10-29",
       "place": "Fakulta zní, HF JAMU, Brno, CZ",
       "type": "performance",
-      "description": "Piece for a synchronized laptop ensemble, using custom Minimal Computer Music software."
+      "description": "Piece for a synchronized laptop ensemble, using custom Minimal Computer Music software.",
+      "selected": true
     },
     {
       "title": "uuuhhhhhhh",
       "date": "2025-11-30",
       "place": "Soundchain, Divadlo na Orlí, Brno, CZ",
       "type": "composition",
-      "description": "Piece for voice and live electronics, performed by Vojtěch Šembera."
+      "description": "Piece for voice and live electronics, performed by Vojtěch Šembera.",
+      "selected": true
     },
     {
       "title": "PicidÆ",
@@ -153,19 +173,22 @@
       "place": "SONDA festival, Divadlo na Orlí, Brno, CZ",
       "type": "installation",
       "description": "Solo installation part of Trychtýř project.",
-      "link": "/works/ecosystem/"
+      "link": "/works/ecosystem/",
+      "selected": true
     },
     {
       "title": "Art / Work Balance",
       "date": "2025-12-03",
       "place": "Studio soudobé hudby, HF JAMU, Brno, CZ",
-      "type": "live coding performance"
+      "type": "live coding performance",
+      "selected": true
     },
     {
       "title": "Le Placard / Brno Headphone Festival 2025",
       "date": "2025-12-14",
       "place": "Rello, Brno, CZ",
-      "type": "live set"
+      "type": "live set",
+      "selected": true
     },
     {
       "title": "Ecosystem 2.0",
@@ -173,21 +196,24 @@
       "place": "HF JAMU, Brno, CZ",
       "type": "installation",
       "description": "Semestral piece presentation.",
-      "link": "/works/ecosystem/"
+      "link": "/works/ecosystem/",
+      "selected": true
     },
     {
       "title": "Ceramic Landscapes",
       "date": "2026-01-30",
       "place": "NanoFestical, Kafara, Brno, CZ",
       "type": "performance",
-      "description": "W/ Petr Němec and Sára Bočková"
+      "description": "W/ Petr Němec and Sára Bočková",
+      "selected": true
     },
     {
       "title": "Ecosystem 2.0",
       "date": "2026-02-05",
       "place": "Soundchain, Divadlo na Orlí, Brno, CZ",
       "type": "installation",
-      "link": "/works/ecosystem/"
+      "link": "/works/ecosystem/",
+      "selected": true
     },
     {
       "title": "hear:here",
@@ -195,47 +221,54 @@
       "place": "Špilberk Park, Brno, CZ",
       "type": "sound walk",
       "description": "Launch of hear:here, collective sound mapping platform.",
-      "link": "/works/hear-here/"
+      "link": "/works/hear-here/",
+      "selected": true
     },
     {
       "title": "„Samé schválnosti a vtipy“ – Janáčkovo Capriccio 1926",
       "date": "2026-06-02",
       "place": "HF JAMU, Brno, CZ",
       "type": "live visuals",
-      "description": "W/ Matyáš Hubáček."
+      "description": "W/ Matyáš Hubáček.",
+      "selected": true
     },
     {
       "title": "KRAA! #10 – Festival skutočne súčasnej hudby",
       "date": "2026-06-19",
       "place": "A4, Bratislava, SK",
-      "type": "live set"
+      "type": "live set",
+      "selected": true
     },
     {
       "title": "PicidÆ 2.0",
       "date": "2026-06-20",
       "place": "113/115 Output, CO.LABS park, Brno, CZ",
       "type": "installation",
-      "link": "/works/ecosystem/"
+      "link": "/works/ecosystem/",
+      "selected": true
     },
     {
       "title": "Prúd v zrýchlenom zábere",
       "date": "2026-08-06",
       "place": "Hraničář, Ústí nad Labem, CZ",
       "type": "performance",
-      "description": "W/ Agáta Kertész."
+      "description": "W/ Agáta Kertész.",
+      "selected": true
     },
     {
       "title": "Rizodencies 2026: Scores",
       "date": "2026-09-01 - 2026-09-28",
       "place": "Zavod Rizoma, Čermožiše, SI",
-      "type": "residency"
+      "type": "residency",
+      "selected": true
     },
     {
       "title": "We Are In Your Garden",
       "date": "2026-09-28",
       "place": "Ars Electronica, Anton Bruckner University Linz, AT",
       "type": "composition",
-      "description": "Sonic Saturday, DodekaOTTO listening experience - piece for 20-channel sound sculpture."
+      "description": "Sonic Saturday, DodekaOTTO listening experience - piece for 20-channel sound sculpture.",
+      "selected": true
     },
     {
       "title": "Geofónie",
@@ -243,34 +276,39 @@
       "place": "Biela noc, Bratislava, SK",
       "type": "installation",
       "description": "W/ Trychtýř collective.",
-      "link": "/works/geofonie/"
+      "link": "/works/geofonie/",
+      "selected": true
     },
     {
       "title": "Ecosystem 2.0",
       "date": "2026-10-04 - 2026-10-08",
       "place": "Expozice nové hudby, Besední dům, Brno, CZ",
       "type": "installation",
-      "link": "/works/ecosystem/"
+      "link": "/works/ecosystem/",
+      "selected": true
     },
     {
       "title": "hear:here",
       "date": "2026-10-02 - 2026-10-09",
       "place": "Expozice nové hudby, Špilberk park, Brno, CZ",
       "type": "sound walk",
-      "link": "/works/hear-here/"
+      "link": "/works/hear-here/",
+      "selected": true
     },
     {
       "title": "Glagolská mše - Janáček Brno",
       "date": "2026-10-13 - 2026-11-17",
       "place": "Žlutý Kopec Water Tanks, Brno, CZ",
       "type": "composition",
-      "description": "Ambisonic variation of the Glagolitic Mass by Leoš Janáček."
+      "description": "Ambisonic variation of the Glagolitic Mass by Leoš Janáček.",
+      "selected": true
     },
     {
       "title": "Mycelium",
       "date": "2026-11-07",
       "place": "SONDA festival, CO.LABS, Brno, CZ",
-      "type": "installation"
+      "type": "installation",
+      "selected": true
     }
   ]
 }

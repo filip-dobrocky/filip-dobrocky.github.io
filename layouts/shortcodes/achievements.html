@@ -8,7 +8,9 @@
   }
 </style>
 {{ $year := "" }}
-{{ range sort .Site.Data.achievements.list "date" "desc" }}
+{{ $list := .Site.Data.achievements.list }}
+{{ if .Get "selected" }}{{ $list = where $list "selected" true }}{{ end }}
+{{ range sort $list "date" "desc" }}
   {{ $y := substr .date 0 4 }}
   {{ if ne $y $year }}
     {{ $year = $y }}

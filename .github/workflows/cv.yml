@@ -32,6 +32,7 @@ jobs:
         run: |
           mkdir -p static/cv
           mv cv-generator/cv.pdf static/cv/FilipDobrockyCV.pdf
+          mv cv-generator/cv_long.pdf static/cv/FilipDobrockyCV_long.pdf
 
       - name: Set up authentication
         run: |
@@ -41,6 +42,6 @@ jobs:
 
       - name: Commit and push CV PDF
         run: |
-          git add static/cv/FilipDobrockyCV.pdf
+          git add static/cv/FilipDobrockyCV.pdf static/cv/FilipDobrockyCV_long.pdf
           git commit -m 'Update CV PDF [auto]' || echo "No changes to commit"
           git push

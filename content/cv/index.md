@@ -4,7 +4,7 @@ date: 2024-07-29T12:31:41+02:00
 draft: false
 ---
 
-[download PDF](/cv/FilipDobrockyCV.pdf)
+download PDF: [short](/cv/FilipDobrockyCV.pdf) / [long](/cv/FilipDobrockyCV_long.pdf)
 
 # CV
 
@@ -87,6 +87,8 @@ Audio hardware assembly
 - **Interactive audio/art, creative coding**: *SuperCollider, Max/MSP/Jitter, Pure Data, Touchdesigner, FMOD studio, p5.js*
 - **DSP, Audio programming**: *JUCE framework*, *Gen*, *DaisySP*
 - **Embedded development**: *ESP32, Arduino, STM32, Daisy Seed, Raspberry Pi, PlatformIO*
+- **Electronics**: *PCB design (KiCad), prototyping, soldering*
+- **3D modelling & printing**: *FreeCAD, parametric / generative modelling in Python, FDM printing (Prusa)*
 - **Web development**: *Hugo, React, Supabase*
 - **Video editing**: *DaVinci Resolve*
 - **Computer vision**: *OpenCV, object detection, MOT*
@@ -96,6 +98,12 @@ Audio hardware assembly
 
 ### languages
 English (proficient), German (learning), Slovak (native), Czech (proficient)
+
+<!-- long-cv -->
+
+### selected presentations
+
+{{< achievements selected="true" >}}
 
 ### workshops (attended)
 

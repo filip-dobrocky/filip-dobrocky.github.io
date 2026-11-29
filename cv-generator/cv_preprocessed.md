@@ -133,6 +133,8 @@ Audio hardware assembly
 - **Interactive audio/art, creative coding**: *SuperCollider, Max/MSP/Jitter, Pure Data, Touchdesigner, FMOD studio, p5.js*
 - **DSP, Audio programming**: *JUCE framework*, *Gen*, *DaisySP*
 - **Embedded development**: *ESP32, Arduino, STM32, Daisy Seed, Raspberry Pi, PlatformIO*
+- **Electronics**: *PCB design (KiCad), prototyping, soldering*
+- **3D modelling & printing**: *FreeCAD, parametric / generative modelling in Python, FDM printing (Prusa)*
 - **Web development**: *Hugo, React, Supabase*
 - **Video editing**: *DaVinci Resolve*
 - **Computer vision**: *OpenCV, object detection, MOT*
@@ -142,60 +144,3 @@ Audio hardware assembly
 
 ### languages
 English (proficient), German (learning), Slovak (native), Czech (proficient)
-
-### workshops (attended)
-
-<span class="cv-row">
-<span class="cv-year">
-2025
-</span>
-<span class="cv-detail">
-**SMC Summer School** - Art Installations     
-(IEM Graz, Winfried Ritsch)  
-</span>
-</span>
-<span class="cv-row">
-<span class="cv-year">
-2025
-</span>
-<span class="cv-detail">
-**Fluid Corpus Manipulation (FluCoMa)**     
-(IEM Graz, Pierre Alexandre Tremblay)  
-</span>
-</span>
-<span class="cv-row">
-<span class="cv-year">
-2024
-</span>
-<span class="cv-detail">
-**Advanced sound design, live electronics and musical programming**     
-(HF JAMU, Bruno Liberda)  
-</span>
-</span>
-<span class="cv-row">
-<span class="cv-year">
-2023
-</span>
-<span class="cv-detail">
-**Spatial sound and ambisonics**  
-(HF JAMU, Thomas Gorbach)  
-</span>
-</span>
-<span class="cv-row">
-<span class="cv-year">
-2023
-</span>
-<span class="cv-detail">
-**Deep Learning for composers and artists**  
-(SVITAVA, Robert B. Lisek)  
-</span>
-</span>
-<span class="cv-row">
-<span class="cv-year">
-2022
-</span>
-<span class="cv-detail">
-**Walking Over Bones** - Field recording  
-(Kunsthalle Bratislava, Tomáš Prištiak)  
-</span>
-</span>
