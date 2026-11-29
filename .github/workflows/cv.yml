@@ -4,6 +4,11 @@ on:
   push:
     branches:
       - main
+    paths:
+      - content/cv/**
+      - data/achievements.json
+      - cv-generator/**
+      - .github/workflows/cv.yml
 
 jobs:
   build-cv:
