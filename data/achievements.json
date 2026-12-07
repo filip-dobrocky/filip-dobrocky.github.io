@@ -309,6 +309,14 @@
       "place": "SONDA festival, CO.LABS, Brno, CZ",
       "type": "installation",
       "selected": true
+    },
+    {
+      "title": "We Are In Your Garden",
+      "date": "2026-11-28",
+      "place": "SONDA festival, Divadlo na Orlí, Brno, CZ",
+      "type": "composition",
+      "description": "DodekaOTTO listening experience - piece for 20-channel sound sculpture.",
+      "selected": false
     }
   ]
 }
