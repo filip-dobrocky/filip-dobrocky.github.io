@@ -50,12 +50,6 @@ Mathemathics class
 VST plugin development  
 {{< endcolumns>}}
 {{< columns>}}
-2024, 2026
-{{< column>}}
-**Installation assistance**  
-Helping artists install sound works: *Beyond the Sound* exhibition (Dům umění Brno, 2024), Aernoudt Jacobs at SONDA festival (2026)  
-{{< endcolumns>}}
-{{< columns>}}
 2023-
 {{< column>}}
 **Bazmek entertainment**  
@@ -78,6 +72,12 @@ Collaborative art project presented at SONDA festival
 {{< column>}}
 **Freelance audio / art work**  
 Recording, mixing, installations, coding...
+{{< endcolumns>}}
+{{< columns>}}
+2024, 2026
+{{< column>}}
+**Installation assistance**  
+*Beyond the Sound* (Dům umění Brno), SONDA festival  
 {{< endcolumns>}}
 {{< columns>}}
 2020
