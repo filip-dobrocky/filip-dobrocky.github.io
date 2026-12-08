@@ -94,6 +94,9 @@ weight = 6
     name = "bandcamp"
     link = "https://filipdobrocky.bandcamp.com/"
   [[params.social]]
+    name = "instagram"
+    link = "https://www.instagram.com/__._.__.__._._______._/"
+  [[params.social]]
     name = "github"
     link = "https://github.com/filip-dobrocky"
   [[params.social]]
