@@ -60,7 +60,7 @@ weight = 6
   showAllPostsArchive = false # default
 
   # Home page settings
-  description = "Sound artist / engineer / software developer."
+  description = "Brno-based sound & media artist / engineer / software developer. Generative systems and spatial sound installations."
   mainSection = "works" # your main section
   mainSectionTitle = "Works"
   showAllPostsOnHomePage = true
